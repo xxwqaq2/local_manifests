@@ -11,24 +11,27 @@
   <remove-project name="frameworks_native" path="frameworks/native" />
   <remove-project name="system_sepolicy" path="system/sepolicy" />
   <!-- Modified platform projects; retain the upstream project groups. -->
-  <project path="build/soong" name="build_soong" remote="audi-xxwqaq2" revision="5d271eadd7ca63575826fe4850ca560e7f99d5f3" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="pdk,sysui-studio,tradefed" />
-  <project path="device/qcom/sepolicy_vndr/sm8650" name="device_qcom_sepolicy_vndr_sm8650" remote="audi-xxwqaq2" revision="c0f524076a5d8aff859e90ba076cfb5a1b6ed997" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="lanai-vendor,qcom" />
-  <project path="frameworks/av" name="frameworks_av" remote="audi-xxwqaq2" revision="617277d34a3adb57f3f321fd6af7fb02bd5cde40" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="pdk,sysui-studio" />
-  <project path="frameworks/base" name="frameworks_base" remote="audi-xxwqaq2" revision="9a10c6a74f7bc2a9cef801f413183cbd809f0e5e" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
-  <project path="frameworks/native" name="frameworks_native" remote="audi-xxwqaq2" revision="c2ad8abfb17b2365c0b1fe059aa7e7f585c4edcb" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="pdk" />
-  <project path="system/sepolicy" name="system_sepolicy" remote="audi-xxwqaq2" revision="048772c0d3959a5c68690b51c1c3a240bcd33a8d" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="pdk" />
+  <project path="build/soong" name="build_soong" remote="audi-xxwqaq2" revision="520742b3ba64ebaa70baff2601419b6b04766c41" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="pdk,sysui-studio,tradefed" />
+  <project path="device/qcom/sepolicy_vndr/sm8650" name="device_qcom_sepolicy_vndr_sm8650" remote="audi-xxwqaq2" revision="12295724a2ebccfe52fbcd47ebded92d8f7b1132" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="lanai-vendor,qcom" />
+  <project path="frameworks/av" name="frameworks_av" remote="audi-xxwqaq2" revision="8f5ca9daab9fe481a7718329fbb08ec8959118b8" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="pdk,sysui-studio" />
+  <project path="frameworks/base" name="frameworks_base" remote="audi-xxwqaq2" revision="467d2db8c4f8105a3dd8d3adc9939713ad1216c8" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
+  <project path="frameworks/native" name="frameworks_native" remote="audi-xxwqaq2" revision="ee2af0539bc34743b4625f364f14f50d0afcce4c" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="pdk" />
+  <project path="system/sepolicy" name="system_sepolicy" remote="audi-xxwqaq2" revision="fd835c9c264085fd8a4f4b40f1d0200956c3eb2f" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" groups="pdk" />
   <!-- Device, proprietary inputs and the camera/Dolby integrations. -->
-  <project path="device/oneplus/audi" name="device_oneplus_audi" remote="audi-xxwqaq2" revision="550f2e512b3a65053d23aa4b9b46aeb0cd1b2cd1" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
-  <project path="device/oneplus/sm8650-common" name="device_oneplus_sm8650-common" remote="audi-xxwqaq2" revision="2fa23c24121af208937e694f7c77c5f2608fc4c0" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
+  <project path="device/oneplus/audi" name="device_oneplus_audi" remote="audi-xxwqaq2" revision="bedb82cecc24c76793d458eea6d7f3a3c48f5669" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
+  <project path="device/oneplus/sm8650-common" name="device_oneplus_sm8650-common" remote="audi-xxwqaq2" revision="9841c705a4cc8c3720ba3b093234233657dc3714" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
   <project path="vendor/oneplus/audi" name="vendor_oneplus_audi" remote="audi-xxwqaq2" revision="7b40f4ca45d2353a9da601e12a47adc1eacb1738" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
   <project path="vendor/oneplus/sm8650-common" name="vendor_oneplus_sm8650-common" remote="audi-xxwqaq2" revision="b62028b85dc64a6b74f1e7a666368e993ad2c9c7" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
   <project path="vendor/oplus/camera" name="vendor_oplus_camera" remote="audi-xxwqaq2" revision="0b9538c6ba419e908f101d317f9b93bf20c5fa04" upstream="refs/heads/17-audi" dest-branch="refs/heads/17-audi" />
-  <project path="vendor/oneplus/dolby" name="vendor_oneplus_dolby" remote="audi-xxwqaq2" revision="50edef06a5114c921514e718173cc34bf847d13e" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
-  <!-- Unmodified external dependencies at their tested commits. -->
-  <project path="hardware/oplus" name="oplus-avalon/hardware_oplus" remote="audi-github" revision="f4db5f06910d224ee1d1e6fb18f3099d8cd1389c" upstream="refs/heads/17" dest-branch="refs/heads/17" />
-  <project path="vendor/oneplus/ir" name="crdroidandroid/proprietary_vendor_oneplus_ir" remote="audi-gitlab" revision="c398de3b34c2c6ae03a75da8dad3971f75b275d2" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
-  <project path="kernel/oneplus/sm8650" name="crdroidandroid/android_kernel_oneplus_sm8650" remote="audi-github" revision="ab6a54c3ade1417873c9d3cf4b8804cf84b2b6e7" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
-  <project path="kernel/oneplus/sm8650-devicetrees" name="crdroidandroid/android_kernel_oneplus_sm8650-devicetrees" remote="audi-github" revision="ac4deaf4f4e02fd17360be0acd6d5aa834736b5c" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
-  <!-- Upstream 17.0 was rewritten. The tested SHA remains at refs/heads/16.0. -->
-  <project path="kernel/oneplus/sm8650-modules" name="crdroidandroid/android_kernel_oneplus_sm8650-modules" remote="audi-github" revision="584e4b0858183996841a20effbf42316486f934a" upstream="refs/heads/16.0" dest-branch="refs/heads/17.0" />
+  <project path="vendor/oneplus/dolby" name="vendor_oneplus_dolby" remote="audi-xxwqaq2" revision="c13910bdc5d95e8fb4363514fd91b99cb1872313" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
+  <!-- hardware/oplus is modified for the OPlus camera, so it now comes from the audi fork. -->
+  <project path="hardware/oplus" name="hardware_oplus" remote="audi-xxwqaq2" revision="9d0300c8b3449362d20eb7e227090bcf35af5856" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
+  <!-- Unmodified inputs, mirrored in the audi org so the whole tree comes from one place. -->
+  <project path="vendor/oneplus/ir" name="vendor_oneplus_ir" remote="audi-xxwqaq2" revision="c398de3b34c2c6ae03a75da8dad3971f75b275d2" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
+  <!-- com.crdroid.apps.resources, required by LunarisDolby and its RRO. Upstream still pins it to 16.0. -->
+  <project path="packages/resources/apps" name="packages_resources_apps" remote="audi-xxwqaq2" revision="75990eb5f88c3d21de0b4a01ec522b6ea3722f90" upstream="refs/heads/16.0" dest-branch="refs/heads/16.0" />
+  <!-- Kernels follow crdroid upstream; 17.0 now carries the tested commits. -->
+  <project path="kernel/oneplus/sm8650" name="crdroidandroid/android_kernel_oneplus_sm8650" remote="audi-github" revision="4091cd2fbe730d381ea79bfa5506c83fbaf464c5" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
+  <project path="kernel/oneplus/sm8650-devicetrees" name="crdroidandroid/android_kernel_oneplus_sm8650-devicetrees" remote="audi-github" revision="efac9372a17132e9c6ff437cf8869c9e6de546e1" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
+  <project path="kernel/oneplus/sm8650-modules" name="crdroidandroid/android_kernel_oneplus_sm8650-modules" remote="audi-github" revision="1ae1387774a8915beff1669a65104f13e8299440" upstream="refs/heads/17.0" dest-branch="refs/heads/17.0" />
 </manifest>

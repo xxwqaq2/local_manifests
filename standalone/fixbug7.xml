@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <include name="standalone/upstream-17.xml" />
-  <include name="manifests.xml" />
+  <include name="standalone/manifests-42-fixbug7.xml" />
 </manifest>
